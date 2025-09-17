@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header, footer {
+  background-color: #333;
+  color: #fff;
+  padding: 0px;
+  text-align: center;
+}
+
+main {
+  display: flex;
+  flex-grow: 1;
+}
+
+aside {
+  background-color: #05314b;
+  padding: 20px;
+  width: 200px;
+  min-width: 200px;
+}
+
+aside ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+aside li a {
+  display: block;
+  padding: 8px;
+  text-decoration: none;
+  color: #555;
+}
+
+aside li a:hover {
+  background-color: #ccc;
+}
+
+section {
+  background-color: #f5f5dc;
+  padding:20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+section footer {
+  margin-top: auto;
+  background-color: #3e2f1c;
+  padding:20px;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+aside li a {
+  color: #f5f5dc;
+  text-decoration: none;
+}
+
+aside li a:hover {
+  color: #fff;
+  background-color: #0f487c; 
+}
+
+p {
+  color: #08455e;
+}
+
+#KontenUtama {
+  color: rgb(8, 33, 141);
+}
+
+#Menu {
+  color: white;
+}
+
+.teks-menu {
+  color: #f5f5dc; 
+}
